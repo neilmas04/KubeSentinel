@@ -1,0 +1,23 @@
+{
+  "id": "20261214T040252Z-B-bf2c7f",
+  "kind": "B",
+  "context": "kind-microservices-lab",
+  "namespace": "kubesentinel-lab",
+  "start": "2026-12-14T04:02:52.483+00:00",
+  "outcome": "completed",
+  "binary": "942679ef0a7e198411da8a7ede9115f781004d970c06760099e628d643224db9",
+  "manifest": "86e3fc534921cf37e631d3f9155d25e7f69793545a5d97359da9e8007b006867",
+  "control": "5d32c409-3375-4d1e-ae7e-2e73f39662d6",
+  "rate_kib_s": 60,
+  "post_s": 30,
+  "period_s": 3,
+  "limit": 67108864,
+  "target": "4cf6e110-5df4-48ce-bf97-a2eba2c4ebcc",
+  "name": "experiment-7447d6b9cb-nbdjb",
+  "initial": 12021760,
+  "image": "docker.io/library/python@sha256:b47659d21a60135f52f162f9a9234784dcef99bdbaf6cd57c8486bfd0eddb29d",
+  "growth_start": "2026-12-14T04:02:53.926+00:00",
+  "verified": "2026-12-14T04:15:45.552+00:00",
+  "final_usage": 12013568,
+  "end": "2026-12-14T04:16:15.577+00:00"
+}

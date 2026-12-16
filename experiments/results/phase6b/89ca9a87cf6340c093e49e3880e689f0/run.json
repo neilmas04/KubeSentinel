@@ -1,0 +1,14 @@
+{
+  "run": "89ca9a87cf6340c093e49e3880e689f0",
+  "target": "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+  "pod": "inventory-864667d8f4-hwbd9",
+  "started": "2026-12-14T17:10:07.828+00:00",
+  "container": "containerd://771ba338cd0201cbdd6bdbb2354be6e47584fad4d1cb9c70b19e009b85b72a55",
+  "initial_bytes": 4554752,
+  "outcome": "interrupted",
+  "growth_start": "2026-12-14T17:10:09.868+00:00",
+  "release_requested": "2026-12-14T17:23:19.862+00:00",
+  "ended": "2026-12-14T17:23:19.948+00:00",
+  "orders_ok": 265,
+  "orders_failed": 0
+}

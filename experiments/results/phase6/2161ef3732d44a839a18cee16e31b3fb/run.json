@@ -1,0 +1,12 @@
+{
+  "run": "2161ef3732d44a839a18cee16e31b3fb",
+  "target": "c01b617d-f21f-4a8c-9f64-bf9af579a2b9",
+  "pod": "experiment-7447d6b9cb-jzm5t",
+  "started": "2026-12-14T05:25:36.105+00:00",
+  "container": "containerd://2445e305e8ef1ee2569e353d883061ab6ea8c0697c5587dea74fda7fe2b9be19",
+  "initial_bytes": 14290944,
+  "outcome": "interrupted",
+  "growth_start": "2026-12-14T05:25:38.792+00:00",
+  "release_requested": "2026-12-14T05:39:00.777+00:00",
+  "ended": "2026-12-14T05:39:00.777+00:00"
+}

@@ -1,0 +1,13 @@
+test_exact_gate (test_phase6.GateTest.test_exact_gate) ... ok
+test_reject (test_phase6.GateTest.test_reject) ... ok
+test_exact_gate (test_phase6b.GateTest.test_exact_gate) ... ok
+test_interval (test_phase6b.GateTest.test_interval) ... ok
+test_ramp_ended (test_phase6b.GateTest.test_ramp_ended) ... ok
+test_reject (test_phase6b.GateTest.test_reject) ... ok
+test_role_scope (test_phase6b.GateTest.test_role_scope) ... ok
+test_traffic_stop (test_phase6b.GateTest.test_traffic_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.201s
+
+OK

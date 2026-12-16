@@ -1,0 +1,2 @@
+2026-12-14T05:25:38.901631295Z growth started
+2026-12-14T05:38:57.488243695Z growth stopped, mappings released

@@ -1,0 +1,9 @@
+﻿LAST SEEN   TYPE      REASON             OBJECT                            MESSAGE
+25m         Warning   Unhealthy          pod/inventory-864667d8f4-hx8mc    Readiness probe failed: Get "http://10.244.1.4:8000/readyz": dial tcp 10.244.1.4:8000: connect: connection refused
+25m         Normal    Scheduled          pod/inventory-864667d8f4-hwbd9    Successfully assigned kubesentinel-demo/inventory-864667d8f4-hwbd9 to microservices-lab-worker
+25m         Normal    Killing            pod/inventory-864667d8f4-hx8mc    Stopping container inventory
+25m         Normal    SuccessfulCreate   replicaset/inventory-864667d8f4   Created pod: inventory-864667d8f4-hwbd9
+25m         Normal    Pulled             pod/inventory-864667d8f4-hwbd9    Container image "kubesentinel-shop:6b" already present on machine and can be accessed by the pod
+25m         Normal    Created            pod/inventory-864667d8f4-hwbd9    Container created
+25m         Normal    Started            pod/inventory-864667d8f4-hwbd9    Container started
+25m         Warning   Unhealthy          pod/inventory-864667d8f4-hwbd9    Readiness probe failed: Get "http://10.244.1.7:8000/readyz": dial tcp 10.244.1.7:8000: connect: connection refused

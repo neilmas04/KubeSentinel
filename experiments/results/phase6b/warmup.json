@@ -1,0 +1,193 @@
+{
+  "activity": [
+    {
+      "namespace": "kubesentinel-demo",
+      "deployment": "inventory",
+      "pod": "inventory-864667d8f4-hx8mc",
+      "pod_uid": "ad2215ec-1f39-4d41-95a0-6766623909ee",
+      "container": "inventory",
+      "container_id": "containerd://cb24ab927d5297bba8238bbae6ebe806a809206bb4f8e561ccdaf6984a84d8b4",
+      "restarts": 0,
+      "limit_bytes": 67108864,
+      "observed_at": "2026-12-14T15:50:59.765Z",
+      "usage_bytes": 4214784,
+      "timestamp": "2026-12-14T15:51:00.3066983Z",
+      "status": "warming_up",
+      "utilization_pct": 6.280517578125
+    },
+    {
+      "namespace": "kubesentinel-demo",
+      "deployment": "inventory",
+      "pod": "inventory-864667d8f4-l6tn7",
+      "pod_uid": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+      "container": "inventory",
+      "container_id": "containerd://081d579ac893f8939146b063a63bbcd77b602a66fa5ba85227e88bded605e176",
+      "restarts": 0,
+      "limit_bytes": 67108864,
+      "observed_at": "2026-12-14T15:50:50.37Z",
+      "usage_bytes": 9265152,
+      "timestamp": "2026-12-14T15:51:00.3066983Z",
+      "status": "warming_up",
+      "utilization_pct": 13.80615234375
+    }
+  ],
+  "cluster": "kind-microservices-lab",
+  "demo": null,
+  "deployment": "inventory",
+  "fresh": true,
+  "lab": {
+    "order": {
+      "namespace": "kubesentinel-demo",
+      "deployment": "order",
+      "pod": "order-55c5cbcb59-8xt89",
+      "pod_uid": "8839e8b6-7f0b-4090-8002-c6bbe68f9b34",
+      "container": "order",
+      "container_id": "containerd://63ee1ca4f2a6d7ebe29c8c201393fcb0c07f1af672f1650e80746bc94d3ee6a9",
+      "restarts": 0,
+      "limit_bytes": 67108864,
+      "ready": true,
+      "metrics": {
+        "namespace": "kubesentinel-demo",
+        "deployment": "order",
+        "pod": "order-55c5cbcb59-8xt89",
+        "pod_uid": "8839e8b6-7f0b-4090-8002-c6bbe68f9b34",
+        "container": "order",
+        "container_id": "containerd://63ee1ca4f2a6d7ebe29c8c201393fcb0c07f1af672f1650e80746bc94d3ee6a9",
+        "restarts": 0,
+        "limit_bytes": 67108864,
+        "observed_at": "2026-12-14T15:51:36.122Z",
+        "usage_bytes": 5767168,
+        "success": 31,
+        "failed": 0
+      }
+    },
+    "kubernetes": true,
+    "prometheus": true,
+    "desired": 2,
+    "ready": 2,
+    "nodes": 3,
+    "ready_nodes": 3,
+    "inventory": [
+      {
+        "namespace": "kubesentinel-demo",
+        "deployment": "inventory",
+        "pod": "inventory-864667d8f4-hx8mc",
+        "pod_uid": "ad2215ec-1f39-4d41-95a0-6766623909ee",
+        "container": "inventory",
+        "container_id": "containerd://cb24ab927d5297bba8238bbae6ebe806a809206bb4f8e561ccdaf6984a84d8b4",
+        "restarts": 0,
+        "limit_bytes": 67108864,
+        "ready": true,
+        "cpu_millicores": 0.6258000000000041
+      },
+      {
+        "namespace": "kubesentinel-demo",
+        "deployment": "inventory",
+        "pod": "inventory-864667d8f4-l6tn7",
+        "pod_uid": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+        "container": "inventory",
+        "container_id": "containerd://081d579ac893f8939146b063a63bbcd77b602a66fa5ba85227e88bded605e176",
+        "restarts": 0,
+        "limit_bytes": 67108864,
+        "ready": true,
+        "cpu_millicores": 0.4933999999999994
+      }
+    ]
+  },
+  "last_success": "2026-12-14T15:51:40.2103635Z",
+  "latest": "2026-12-14T15:51:39.765Z",
+  "mode": "observe",
+  "namespace": "kubesentinel-demo",
+  "phase4_stop": true,
+  "policy": {
+    "agreement": 0.9,
+    "consecutive": 3,
+    "cooldown_s": 600,
+    "fresh_s": 30,
+    "min_peers": 1,
+    "timeout_s": 120,
+    "window_s": 600
+  },
+  "predictions": [],
+  "recovery_enabled": false,
+  "server_time": "2026-12-14T15:51:47.9808615Z",
+  "session": [],
+  "telemetry": "fresh",
+  "uptime_s": 48,
+  "workloads": [
+    {
+      "namespace": "kubesentinel-demo",
+      "deployment": "inventory",
+      "pod": "inventory-864667d8f4-hx8mc",
+      "pod_uid": "ad2215ec-1f39-4d41-95a0-6766623909ee",
+      "container": "inventory",
+      "container_id": "containerd://cb24ab927d5297bba8238bbae6ebe806a809206bb4f8e561ccdaf6984a84d8b4",
+      "restarts": 0,
+      "limit_bytes": 67108864,
+      "observed_at": "2026-12-14T15:51:39.765Z",
+      "usage_bytes": 4386816,
+      "timestamp": "2026-12-14T15:51:40.2103635Z",
+      "status": "warming_up",
+      "utilization_pct": 6.536865234375,
+      "points": [
+        {
+          "at": "2026-12-14T15:50:59.765Z",
+          "bytes": 4214784
+        },
+        {
+          "at": "2026-12-14T15:51:09.765Z",
+          "bytes": 4235264
+        },
+        {
+          "at": "2026-12-14T15:51:19.765Z",
+          "bytes": 4337664
+        },
+        {
+          "at": "2026-12-14T15:51:29.765Z",
+          "bytes": 4349952
+        },
+        {
+          "at": "2026-12-14T15:51:39.765Z",
+          "bytes": 4386816
+        }
+      ]
+    },
+    {
+      "namespace": "kubesentinel-demo",
+      "deployment": "inventory",
+      "pod": "inventory-864667d8f4-l6tn7",
+      "pod_uid": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+      "container": "inventory",
+      "container_id": "containerd://081d579ac893f8939146b063a63bbcd77b602a66fa5ba85227e88bded605e176",
+      "restarts": 0,
+      "limit_bytes": 67108864,
+      "observed_at": "2026-12-14T15:51:30.37Z",
+      "usage_bytes": 9355264,
+      "timestamp": "2026-12-14T15:51:32.1925234Z",
+      "status": "warming_up",
+      "utilization_pct": 13.9404296875,
+      "points": [
+        {
+          "at": "2026-12-14T15:50:50.37Z",
+          "bytes": 9265152
+        },
+        {
+          "at": "2026-12-14T15:51:00.37Z",
+          "bytes": 8720384
+        },
+        {
+          "at": "2026-12-14T15:51:10.37Z",
+          "bytes": 9297920
+        },
+        {
+          "at": "2026-12-14T15:51:20.37Z",
+          "bytes": 9064448
+        },
+        {
+          "at": "2026-12-14T15:51:30.37Z",
+          "bytes": 9355264
+        }
+      ]
+    }
+  ]
+}

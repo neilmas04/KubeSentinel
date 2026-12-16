@@ -1,0 +1,140 @@
+=== RUN   TestEviction
+--- PASS: TestEviction (0.00s)
+=== RUN   TestVerification
+--- PASS: TestVerification (0.00s)
+=== RUN   TestReleaseCancelsStreak
+--- PASS: TestReleaseCancelsStreak (0.00s)
+=== RUN   TestThresholdIndependence
+--- PASS: TestThresholdIndependence (0.00s)
+=== RUN   TestTrialThirdObservation
+--- PASS: TestTrialThirdObservation (0.00s)
+=== RUN   TestSafety
+=== RUN   TestSafety/stateful
+=== RUN   TestSafety/changed
+=== RUN   TestSafety/ok
+=== RUN   TestSafety/owner
+=== RUN   TestSafety/uid
+=== RUN   TestSafety/container
+=== RUN   TestSafety/peer
+=== RUN   TestSafety/pdb
+=== RUN   TestSafety/optout
+=== RUN   TestSafety/restart
+=== RUN   TestSafety/terminating
+=== RUN   TestSafety/namespace
+--- PASS: TestSafety (0.00s)
+    --- PASS: TestSafety/stateful (0.00s)
+    --- PASS: TestSafety/changed (0.00s)
+    --- PASS: TestSafety/ok (0.00s)
+    --- PASS: TestSafety/owner (0.00s)
+    --- PASS: TestSafety/uid (0.00s)
+    --- PASS: TestSafety/container (0.00s)
+    --- PASS: TestSafety/peer (0.00s)
+    --- PASS: TestSafety/pdb (0.00s)
+    --- PASS: TestSafety/optout (0.00s)
+    --- PASS: TestSafety/restart (0.00s)
+    --- PASS: TestSafety/terminating (0.00s)
+    --- PASS: TestSafety/namespace (0.00s)
+=== RUN   TestQualification
+--- PASS: TestQualification (0.00s)
+=== RUN   TestControllerModes
+=== RUN   TestControllerModes/observe
+=== RUN   TestControllerModes/dry-run
+=== RUN   TestControllerModes/disabled
+=== RUN   TestControllerModes/cooldown
+=== RUN   TestControllerModes/busy
+=== RUN   TestControllerModes/active
+=== RUN   TestControllerModes/timeout
+=== RUN   TestControllerModes/wrong_gate
+=== RUN   TestControllerModes/disarm
+--- PASS: TestControllerModes (0.00s)
+    --- PASS: TestControllerModes/observe (0.00s)
+    --- PASS: TestControllerModes/dry-run (0.00s)
+    --- PASS: TestControllerModes/disabled (0.00s)
+    --- PASS: TestControllerModes/cooldown (0.00s)
+    --- PASS: TestControllerModes/busy (0.00s)
+    --- PASS: TestControllerModes/active (0.00s)
+    --- PASS: TestControllerModes/timeout (0.00s)
+    --- PASS: TestControllerModes/wrong_gate (0.00s)
+    --- PASS: TestControllerModes/disarm (0.00s)
+=== RUN   TestTelemetry
+=== RUN   TestTelemetry/nan
+=== RUN   TestTelemetry/opt_out
+=== RUN   TestTelemetry/wrong_owner
+=== RUN   TestTelemetry/wrong_limit
+=== RUN   TestTelemetry/ambiguous
+=== RUN   TestTelemetry/valid
+=== RUN   TestTelemetry/partial
+=== RUN   TestTelemetry/previous_container
+=== RUN   TestTelemetry/empty
+=== RUN   TestTelemetry/other_uid
+=== RUN   TestTelemetry/warning
+=== RUN   TestTelemetry/deleted
+=== RUN   TestTelemetry/missing_limit
+=== RUN   TestTelemetry/wrong_target
+=== RUN   TestTelemetry/misaligned
+--- PASS: TestTelemetry (0.00s)
+    --- PASS: TestTelemetry/nan (0.00s)
+    --- PASS: TestTelemetry/opt_out (0.00s)
+    --- PASS: TestTelemetry/wrong_owner (0.00s)
+    --- PASS: TestTelemetry/wrong_limit (0.00s)
+    --- PASS: TestTelemetry/ambiguous (0.00s)
+    --- PASS: TestTelemetry/valid (0.00s)
+    --- PASS: TestTelemetry/partial (0.00s)
+    --- PASS: TestTelemetry/previous_container (0.00s)
+    --- PASS: TestTelemetry/empty (0.00s)
+    --- PASS: TestTelemetry/other_uid (0.00s)
+    --- PASS: TestTelemetry/warning (0.00s)
+    --- PASS: TestTelemetry/deleted (0.00s)
+    --- PASS: TestTelemetry/missing_limit (0.00s)
+    --- PASS: TestTelemetry/wrong_target (0.00s)
+    --- PASS: TestTelemetry/misaligned (0.00s)
+=== RUN   TestQueryUnavailable
+--- PASS: TestQueryUnavailable (0.00s)
+=== RUN   TestPhase2Replay
+    prediction_test.go:68: matched 2 live forecasts, suppressed 2 post-release forecasts
+--- PASS: TestPhase2Replay (0.01s)
+=== RUN   TestGrowthAndControl
+--- PASS: TestGrowthAndControl (0.00s)
+=== RUN   TestTrendAndSeverity
+=== RUN   TestTrendAndSeverity/falling
+=== RUN   TestTrendAndSeverity/slow
+=== RUN   TestTrendAndSeverity/fast
+--- PASS: TestTrendAndSeverity (0.00s)
+    --- PASS: TestTrendAndSeverity/falling (0.00s)
+    --- PASS: TestTrendAndSeverity/slow (0.00s)
+    --- PASS: TestTrendAndSeverity/fast (0.00s)
+=== RUN   TestInvalidSamples
+=== RUN   TestInvalidSamples/stale
+=== RUN   TestInvalidSamples/future
+=== RUN   TestInvalidSamples/zero_limit
+=== RUN   TestInvalidSamples/negative_limit
+=== RUN   TestInvalidSamples/at_limit
+=== RUN   TestInvalidSamples/zero_usage
+--- PASS: TestInvalidSamples (0.00s)
+    --- PASS: TestInvalidSamples/stale (0.00s)
+    --- PASS: TestInvalidSamples/future (0.00s)
+    --- PASS: TestInvalidSamples/zero_limit (0.00s)
+    --- PASS: TestInvalidSamples/negative_limit (0.00s)
+    --- PASS: TestInvalidSamples/at_limit (0.00s)
+    --- PASS: TestInvalidSamples/zero_usage (0.00s)
+=== RUN   TestDuplicateAndOrder
+--- PASS: TestDuplicateAndOrder (0.00s)
+=== RUN   TestHistoryReset
+=== RUN   TestHistoryReset/uid
+=== RUN   TestHistoryReset/container
+=== RUN   TestHistoryReset/restart
+=== RUN   TestHistoryReset/limit
+=== RUN   TestHistoryReset/gap
+=== RUN   TestHistoryReset/disappearance
+=== RUN   TestHistoryReset/release
+--- PASS: TestHistoryReset (0.00s)
+    --- PASS: TestHistoryReset/uid (0.00s)
+    --- PASS: TestHistoryReset/container (0.00s)
+    --- PASS: TestHistoryReset/restart (0.00s)
+    --- PASS: TestHistoryReset/limit (0.00s)
+    --- PASS: TestHistoryReset/gap (0.00s)
+    --- PASS: TestHistoryReset/disappearance (0.00s)
+    --- PASS: TestHistoryReset/release (0.00s)
+PASS
+ok  	github.com/benfradjselim/ruptura/internal/recovery	0.032s
+?   	github.com/benfradjselim/ruptura/cmd/kubesentinel	[no test files]

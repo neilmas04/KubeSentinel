@@ -1,0 +1,16 @@
+{
+  "run": "f32b836ca1724faa9970f3359f8cf371",
+  "target": "ad2215ec-1f39-4d41-95a0-6766623909ee",
+  "pod": "inventory-864667d8f4-hx8mc",
+  "started": "2026-12-14T16:19:54.923+00:00",
+  "container": "containerd://cb24ab927d5297bba8238bbae6ebe806a809206bb4f8e561ccdaf6984a84d8b4",
+  "initial_bytes": 4972544,
+  "outcome": "verified",
+  "growth_start": "2026-12-14T16:19:56.754+00:00",
+  "final_bytes": 2842624,
+  "ended": "2026-12-14T16:32:42.336+00:00",
+  "orders_ok": 257,
+  "orders_failed": 0,
+  "recovery_ok": 8,
+  "recovery_failed": 0
+}

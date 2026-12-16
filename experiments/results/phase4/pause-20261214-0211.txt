@@ -1,0 +1,1 @@
+Operator pause for shutdown. Resume only after checkpoint checks.

@@ -1,0 +1,12 @@
+{
+  "run": "63377268cfa146d79637b38985786559",
+  "target": "c01b617d-f21f-4a8c-9f64-bf9af579a2b9",
+  "pod": "experiment-7447d6b9cb-jzm5t",
+  "started": "2026-12-14T05:50:51.866+00:00",
+  "container": "containerd://2445e305e8ef1ee2569e353d883061ab6ea8c0697c5587dea74fda7fe2b9be19",
+  "initial_bytes": 14286848,
+  "outcome": "verified",
+  "growth_start": "2026-12-14T05:50:52.788+00:00",
+  "final_bytes": 19435520,
+  "ended": "2026-12-14T06:02:41.706+00:00"
+}

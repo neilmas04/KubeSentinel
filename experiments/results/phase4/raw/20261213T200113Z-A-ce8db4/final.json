@@ -1,0 +1,61 @@
+{
+  "at": "2026-12-13T20:17:02.925+00:00",
+  "pods": [
+    {
+      "name": "experiment-7447d6b9cb-vtwr8",
+      "uid": "8bcc831f-8764-40ce-9001-a7abdb1f2345",
+      "created": "2026-12-13T20:00:15Z",
+      "deleting": null,
+      "node": "microservices-lab-worker2",
+      "ready": "2026-12-13T20:16:18Z",
+      "id": "containerd://4a4861a6a9df84b6befc855a48afc946a50271c214bbed92f81611198c955b87",
+      "restarts": 1,
+      "image": "docker.io/library/python@sha256:b47659d21a60135f52f162f9a9234784dcef99bdbaf6cd57c8486bfd0eddb29d",
+      "last": {
+        "containerID": "containerd://99bc546f0592317418a29a4146bef467d6f03e9cc6d2c02ed00d485b68e8b8f5",
+        "exitCode": 137,
+        "finishedAt": "2026-12-13T20:16:07Z",
+        "reason": "OOMKilled",
+        "startedAt": "2026-12-13T20:00:17Z"
+      },
+      "terminated": null,
+      "started": "2026-12-13T20:16:07Z",
+      "limits": {
+        "cpu": "100m",
+        "memory": "64Mi"
+      },
+      "requests": {
+        "cpu": "5m",
+        "memory": "24Mi"
+      },
+      "rate": "60"
+    },
+    {
+      "name": "experiment-7447d6b9cb-xxl8d",
+      "uid": "5d32c409-3375-4d1e-ae7e-2e73f39662d6",
+      "created": "2026-12-13T19:35:34Z",
+      "deleting": null,
+      "node": "microservices-lab-worker",
+      "ready": "2026-12-13T19:35:45Z",
+      "id": "containerd://8efb89e2ae9427d7635f0233c4de165fdbed647f708013f68ff7f039508781b3",
+      "restarts": 0,
+      "image": "docker.io/library/python@sha256:b47659d21a60135f52f162f9a9234784dcef99bdbaf6cd57c8486bfd0eddb29d",
+      "last": null,
+      "terminated": null,
+      "started": "2026-12-13T19:35:35Z",
+      "limits": {
+        "cpu": "100m",
+        "memory": "64Mi"
+      },
+      "requests": {
+        "cpu": "5m",
+        "memory": "24Mi"
+      },
+      "rate": "60"
+    }
+  ],
+  "desired": 2,
+  "available": 2,
+  "deployment": "2d1a736b-7d98-40be-97a3-ed85076822af",
+  "generation": 4
+}

@@ -1,0 +1,67 @@
+{
+  "at": "2026-12-14T15:00:39.354+00:00",
+  "pods": [
+    {
+      "name": "experiment-7447d6b9cb-88xtp",
+      "uid": "0c8663c0-3865-4bab-8dd3-01a2bf88854e",
+      "created": "2026-12-14T06:01:48Z",
+      "deleting": null,
+      "node": "microservices-lab-worker2",
+      "ready": "2026-12-14T14:34:13Z",
+      "id": "containerd://4dfcf47e662adef1a1baca7db37f17a615d90dd19d45d2bae78163348dbcfd56",
+      "restarts": 1,
+      "image": "docker.io/library/python@sha256:b47659d21a60135f52f162f9a9234784dcef99bdbaf6cd57c8486bfd0eddb29d",
+      "last": {
+        "containerID": "containerd://a5b6b32b8e9d36d4e96f88dd0e02286e0880d3d2b395b440a5b45d3c4fdaa37b",
+        "exitCode": 255,
+        "finishedAt": "2026-12-14T14:33:52Z",
+        "reason": "Unknown",
+        "startedAt": "2026-12-14T06:01:51Z"
+      },
+      "terminated": null,
+      "started": "2026-12-14T14:34:01Z",
+      "limits": {
+        "cpu": "100m",
+        "memory": "64Mi"
+      },
+      "requests": {
+        "cpu": "5m",
+        "memory": "24Mi"
+      },
+      "rate": "60"
+    },
+    {
+      "name": "experiment-7447d6b9cb-xxl8d",
+      "uid": "5d32c409-3375-4d1e-ae7e-2e73f39662d6",
+      "created": "2026-12-13T19:35:34Z",
+      "deleting": null,
+      "node": "microservices-lab-worker",
+      "ready": "2026-12-14T14:34:14Z",
+      "id": "containerd://b677df9d79e4a938b6b183d394dd9d0eae0084039b05e9ac7bf1e915b180c7db",
+      "restarts": 2,
+      "image": "docker.io/library/python@sha256:b47659d21a60135f52f162f9a9234784dcef99bdbaf6cd57c8486bfd0eddb29d",
+      "last": {
+        "containerID": "containerd://9cfce316ba3a2cfea2f3edf4e03b86aaee59f0d7e698f3d1a2b4aca760edc009",
+        "exitCode": 255,
+        "finishedAt": "2026-12-14T14:33:52Z",
+        "reason": "Unknown",
+        "startedAt": "2026-12-14T03:02:37Z"
+      },
+      "terminated": null,
+      "started": "2026-12-14T14:34:01Z",
+      "limits": {
+        "cpu": "100m",
+        "memory": "64Mi"
+      },
+      "requests": {
+        "cpu": "5m",
+        "memory": "24Mi"
+      },
+      "rate": "60"
+    }
+  ],
+  "desired": 2,
+  "available": 2,
+  "deployment": "2d1a736b-7d98-40be-97a3-ed85076822af",
+  "generation": 4
+}

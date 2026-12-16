@@ -1,0 +1,467 @@
+{
+  "start": "2026-12-14T16:31:47.291248Z",
+  "end": "2026-12-14T16:32:09.4064793Z",
+  "traffic": [
+    {
+      "at": "2026-12-14T16:31:48.348+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1578",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 172.0
+    },
+    {
+      "at": "2026-12-14T16:31:49.508+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1579",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 140.0
+    },
+    {
+      "at": "2026-12-14T16:31:50.650+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1580",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 141.0
+    },
+    {
+      "at": "2026-12-14T16:31:51.788+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1582",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-hwbd9",
+          "InventoryUID": "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+          "Available": 42
+        }
+      },
+      "wall_ms": 125.0
+    },
+    {
+      "at": "2026-12-14T16:31:52.926+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1583",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 141.0
+    },
+    {
+      "at": "2026-12-14T16:31:54.060+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1584",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-hwbd9",
+          "InventoryUID": "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+          "Available": 42
+        }
+      },
+      "wall_ms": 671.0
+    },
+    {
+      "at": "2026-12-14T16:31:55.738+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1586",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 157.0
+    },
+    {
+      "at": "2026-12-14T16:31:56.891+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1587",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 140.0
+    },
+    {
+      "at": "2026-12-14T16:31:58.031+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1589",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-hwbd9",
+          "InventoryUID": "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+          "Available": 42
+        }
+      },
+      "wall_ms": 157.0
+    },
+    {
+      "at": "2026-12-14T16:31:59.181+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1590",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 140.0
+    },
+    {
+      "at": "2026-12-14T16:32:00.320+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1592",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 125.0
+    },
+    {
+      "at": "2026-12-14T16:32:01.448+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1593",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 141.0
+    },
+    {
+      "at": "2026-12-14T16:32:02.597+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1594",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 140.0
+    },
+    {
+      "at": "2026-12-14T16:32:03.724+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1596",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 157.0
+    },
+    {
+      "at": "2026-12-14T16:32:04.881+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1597",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 109.0
+    },
+    {
+      "at": "2026-12-14T16:32:06.005+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1598",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-hwbd9",
+          "InventoryUID": "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+          "Available": 42
+        }
+      },
+      "wall_ms": 140.0
+    },
+    {
+      "at": "2026-12-14T16:32:07.160+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1600",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-hwbd9",
+          "InventoryUID": "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+          "Available": 42
+        }
+      },
+      "wall_ms": 125.0
+    },
+    {
+      "at": "2026-12-14T16:32:08.283+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1601",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-hwbd9",
+          "InventoryUID": "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+          "Available": 42
+        }
+      },
+      "wall_ms": 125.0
+    },
+    {
+      "at": "2026-12-14T16:32:09.406+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1603",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 125.0
+    }
+  ],
+  "operator": [
+    {
+      "at": "2026-12-14T16:31:48.207+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1577",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 156.0
+    },
+    {
+      "at": "2026-12-14T16:31:51.103+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1581",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 125.0
+    },
+    {
+      "at": "2026-12-14T16:31:54.098+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1585",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 735.0
+    },
+    {
+      "at": "2026-12-14T16:31:57.099+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1588",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 110.0
+    },
+    {
+      "at": "2026-12-14T16:32:00.085+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1591",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 109.0
+    },
+    {
+      "at": "2026-12-14T16:32:03.093+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1595",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-l6tn7",
+          "InventoryUID": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+          "Available": 42
+        }
+      },
+      "wall_ms": 125.0
+    },
+    {
+      "at": "2026-12-14T16:32:06.138+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1599",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-hwbd9",
+          "InventoryUID": "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+          "Available": 42
+        }
+      },
+      "wall_ms": 140.0
+    },
+    {
+      "at": "2026-12-14T16:32:09.116+00:00",
+      "ok": true,
+      "response": {
+        "order": "order-55c5cbcb59-8xt89-1602",
+        "quantity": 1,
+        "status": "accepted",
+        "stock": {
+          "SKU": "MUG-01",
+          "Product": "Ceramic mug",
+          "InventoryPod": "inventory-864667d8f4-hwbd9",
+          "InventoryUID": "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+          "Available": 42
+        }
+      },
+      "wall_ms": 125.0
+    }
+  ]
+}

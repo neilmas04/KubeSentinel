@@ -1,0 +1,2 @@
+process 1: idle initially, SIGTERM exit 0, no inherited growth
+process 2: idle initially, SIGTERM exit 0, no inherited growth

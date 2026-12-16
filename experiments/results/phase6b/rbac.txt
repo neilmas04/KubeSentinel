@@ -1,0 +1,4 @@
+pod/inventory-864667d8f4-hx8mc eviction: no
+pod/inventory-864667d8f4-l6tn7 eviction: no
+pod/order-55c5cbcb59-8xt89 eviction: no
+pod/prometheus-6c54c6cc6c-qnwff eviction: no

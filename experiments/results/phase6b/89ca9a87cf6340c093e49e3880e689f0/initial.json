@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-14T17:10:07.117+00:00",
+  "pods": [
+    {
+      "name": "inventory-864667d8f4-hwbd9",
+      "uid": "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+      "created": "2026-12-14T16:31:47Z",
+      "deleting": null,
+      "node": "microservices-lab-worker",
+      "ready": "2026-12-14T16:31:50Z",
+      "id": "containerd://771ba338cd0201cbdd6bdbb2354be6e47584fad4d1cb9c70b19e009b85b72a55",
+      "restarts": 0,
+      "image": "docker.io/library/import-2026-12-14@sha256:a575ed3886459cf116fdd0e7c649499f2d8dfe713a4d8a385c5e22b911931034",
+      "last": null,
+      "terminated": null,
+      "started": "2026-12-14T16:31:50Z",
+      "limits": {
+        "cpu": "100m",
+        "memory": "64Mi"
+      },
+      "requests": {
+        "cpu": "5m",
+        "memory": "24Mi"
+      }
+    },
+    {
+      "name": "inventory-864667d8f4-l6tn7",
+      "uid": "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+      "created": "2026-12-14T15:45:02Z",
+      "deleting": null,
+      "node": "microservices-lab-worker2",
+      "ready": "2026-12-14T15:45:04Z",
+      "id": "containerd://081d579ac893f8939146b063a63bbcd77b602a66fa5ba85227e88bded605e176",
+      "restarts": 0,
+      "image": "docker.io/library/import-2026-12-14@sha256:a575ed3886459cf116fdd0e7c649499f2d8dfe713a4d8a385c5e22b911931034",
+      "last": null,
+      "terminated": null,
+      "started": "2026-12-14T15:45:04Z",
+      "limits": {
+        "cpu": "100m",
+        "memory": "64Mi"
+      },
+      "requests": {
+        "cpu": "5m",
+        "memory": "24Mi"
+      }
+    }
+  ],
+  "desired": 2,
+  "available": 2,
+  "deployment": "4781e619-14ab-481e-a92a-97fd63f7e5cd",
+  "generation": 1
+}

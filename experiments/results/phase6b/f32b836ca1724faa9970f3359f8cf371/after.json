@@ -1,0 +1,1734 @@
+﻿{
+    "activity":  [
+                     {
+                         "namespace":  "kubesentinel-demo",
+                         "deployment":  "inventory",
+                         "pod":  "inventory-864667d8f4-hx8mc",
+                         "pod_uid":  "ad2215ec-1f39-4d41-95a0-6766623909ee",
+                         "container":  "inventory",
+                         "container_id":  "containerd://cb24ab927d5297bba8238bbae6ebe806a809206bb4f8e561ccdaf6984a84d8b4",
+                         "restarts":  0,
+                         "limit_bytes":  67108864,
+                         "observed_at":  "2026-12-14T15:50:59.765Z",
+                         "usage_bytes":  4214784,
+                         "timestamp":  "2026-12-14T15:51:00.3066983Z",
+                         "status":  "warming_up",
+                         "utilization_pct":  6.280517578125
+                     },
+                     {
+                         "namespace":  "kubesentinel-demo",
+                         "deployment":  "inventory",
+                         "pod":  "inventory-864667d8f4-l6tn7",
+                         "pod_uid":  "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+                         "container":  "inventory",
+                         "container_id":  "containerd://081d579ac893f8939146b063a63bbcd77b602a66fa5ba85227e88bded605e176",
+                         "restarts":  0,
+                         "limit_bytes":  67108864,
+                         "observed_at":  "2026-12-14T15:50:50.37Z",
+                         "usage_bytes":  9265152,
+                         "timestamp":  "2026-12-14T15:51:00.3066983Z",
+                         "status":  "warming_up",
+                         "utilization_pct":  13.80615234375
+                     },
+                     {
+                         "namespace":  "kubesentinel-demo",
+                         "deployment":  "inventory",
+                         "pod":  "inventory-864667d8f4-l6tn7",
+                         "pod_uid":  "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+                         "container":  "inventory",
+                         "container_id":  "containerd://081d579ac893f8939146b063a63bbcd77b602a66fa5ba85227e88bded605e176",
+                         "restarts":  0,
+                         "limit_bytes":  67108864,
+                         "observed_at":  "2026-12-14T16:00:50.37Z",
+                         "usage_bytes":  12673024,
+                         "timestamp":  "2026-12-14T16:00:52.1766056Z",
+                         "status":  "predicted_failure",
+                         "utilization_pct":  18.88427734375,
+                         "failure_type":  "memory_exhaustion",
+                         "severity":  "info",
+                         "eta_seconds":  8736.642096642,
+                         "early_seconds":  6185.505319148,
+                         "late_seconds":  15868.656716417,
+                         "confidence":  0.9047619047619048
+                     },
+                     {
+                         "namespace":  "kubesentinel-demo",
+                         "deployment":  "inventory",
+                         "pod":  "inventory-864667d8f4-hx8mc",
+                         "pod_uid":  "ad2215ec-1f39-4d41-95a0-6766623909ee",
+                         "container":  "inventory",
+                         "container_id":  "containerd://cb24ab927d5297bba8238bbae6ebe806a809206bb4f8e561ccdaf6984a84d8b4",
+                         "restarts":  0,
+                         "limit_bytes":  67108864,
+                         "observed_at":  "2026-12-14T16:00:59.765Z",
+                         "usage_bytes":  6901760,
+                         "timestamp":  "2026-12-14T16:01:00.1653012Z",
+                         "status":  "predicted_failure",
+                         "utilization_pct":  10.284423828125,
+                         "failure_type":  "memory_exhaustion",
+                         "severity":  "info",
+                         "eta_seconds":  16481.779106709,
+                         "early_seconds":  13568.307692307,
+                         "late_seconds":  17292.94117647,
+                         "confidence":  0.9682886823400766
+                     },
+                     {
+                         "namespace":  "kubesentinel-demo",
+                         "deployment":  "inventory",
+                         "pod":  "inventory-864667d8f4-l6tn7",
+                         "pod_uid":  "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+                         "container":  "inventory",
+                         "container_id":  "containerd://081d579ac893f8939146b063a63bbcd77b602a66fa5ba85227e88bded605e176",
+                         "restarts":  0,
+                         "limit_bytes":  67108864,
+                         "observed_at":  "2026-12-14T16:02:40.37Z",
+                         "usage_bytes":  10604544,
+                         "timestamp":  "2026-12-14T16:02:44.1792877Z",
+                         "status":  "healthy",
+                         "utilization_pct":  15.802001953125
+                     },
+                     {
+                         "namespace":  "kubesentinel-demo",
+                         "deployment":  "inventory",
+                         "pod":  "inventory-864667d8f4-hx8mc",
+                         "pod_uid":  "ad2215ec-1f39-4d41-95a0-6766623909ee",
+                         "container":  "inventory",
+                         "container_id":  "containerd://cb24ab927d5297bba8238bbae6ebe806a809206bb4f8e561ccdaf6984a84d8b4",
+                         "restarts":  0,
+                         "limit_bytes":  67108864,
+                         "observed_at":  "2026-12-14T16:03:29.765Z",
+                         "usage_bytes":  4382720,
+                         "timestamp":  "2026-12-14T16:03:32.4177839Z",
+                         "status":  "healthy",
+                         "utilization_pct":  6.53076171875
+                     },
+                     {
+                         "namespace":  "kubesentinel-demo",
+                         "deployment":  "inventory",
+                         "pod":  "inventory-864667d8f4-hx8mc",
+                         "pod_uid":  "ad2215ec-1f39-4d41-95a0-6766623909ee",
+                         "container":  "inventory",
+                         "container_id":  "containerd://cb24ab927d5297bba8238bbae6ebe806a809206bb4f8e561ccdaf6984a84d8b4",
+                         "restarts":  0,
+                         "limit_bytes":  67108864,
+                         "observed_at":  "2026-12-14T16:22:49.765Z",
+                         "usage_bytes":  18915328,
+                         "timestamp":  "2026-12-14T16:22:52.176393Z",
+                         "status":  "predicted_failure",
+                         "utilization_pct":  28.18603515625,
+                         "failure_type":  "memory_exhaustion",
+                         "severity":  "info",
+                         "eta_seconds":  49541.052631578,
+                         "early_seconds":  6060.782967032,
+                         "late_seconds":  200714.117647058,
+                         "confidence":  0.8030409686048149
+                     },
+                     {
+                         "namespace":  "kubesentinel-demo",
+                         "deployment":  "inventory",
+                         "pod":  "inventory-864667d8f4-hx8mc",
+                         "pod_uid":  "ad2215ec-1f39-4d41-95a0-6766623909ee",
+                         "container":  "inventory",
+                         "container_id":  "containerd://cb24ab927d5297bba8238bbae6ebe806a809206bb4f8e561ccdaf6984a84d8b4",
+                         "restarts":  0,
+                         "limit_bytes":  67108864,
+                         "observed_at":  "2026-12-14T16:24:29.765Z",
+                         "usage_bytes":  25198592,
+                         "timestamp":  "2026-12-14T16:24:36.248914Z",
+                         "status":  "healthy",
+                         "utilization_pct":  37.548828125
+                     },
+                     {
+                         "namespace":  "kubesentinel-demo",
+                         "deployment":  "inventory",
+                         "pod":  "inventory-864667d8f4-hwbd9",
+                         "pod_uid":  "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+                         "container":  "inventory",
+                         "container_id":  "containerd://771ba338cd0201cbdd6bdbb2354be6e47584fad4d1cb9c70b19e009b85b72a55",
+                         "restarts":  0,
+                         "limit_bytes":  67108864,
+                         "observed_at":  "2026-12-14T16:32:08.241Z",
+                         "usage_bytes":  2486272,
+                         "timestamp":  "2026-12-14T16:32:12.1182336Z",
+                         "status":  "warming_up",
+                         "utilization_pct":  3.704833984375
+                     },
+                     {
+                         "namespace":  "kubesentinel-demo",
+                         "deployment":  "inventory",
+                         "pod":  "inventory-864667d8f4-l6tn7",
+                         "pod_uid":  "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+                         "container":  "inventory",
+                         "container_id":  "containerd://081d579ac893f8939146b063a63bbcd77b602a66fa5ba85227e88bded605e176",
+                         "restarts":  0,
+                         "limit_bytes":  67108864,
+                         "observed_at":  "2026-12-14T16:32:10.37Z",
+                         "usage_bytes":  11325440,
+                         "timestamp":  "2026-12-14T16:32:12.1182336Z",
+                         "status":  "warming_up",
+                         "utilization_pct":  16.876220703125
+                     },
+                     {
+                         "namespace":  "kubesentinel-demo",
+                         "deployment":  "inventory",
+                         "pod":  "inventory-864667d8f4-hwbd9",
+                         "pod_uid":  "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+                         "container":  "inventory",
+                         "container_id":  "containerd://771ba338cd0201cbdd6bdbb2354be6e47584fad4d1cb9c70b19e009b85b72a55",
+                         "restarts":  0,
+                         "limit_bytes":  67108864,
+                         "observed_at":  "2026-12-14T16:42:08.241Z",
+                         "usage_bytes":  5001216,
+                         "timestamp":  "2026-12-14T16:42:12.1155334Z",
+                         "status":  "predicted_failure",
+                         "utilization_pct":  7.452392578125,
+                         "failure_type":  "memory_exhaustion",
+                         "severity":  "info",
+                         "eta_seconds":  16847.777777777,
+                         "early_seconds":  12804.311111111,
+                         "late_seconds":  20575.162241887,
+                         "confidence":  0.9311098961180974
+                     },
+                     {
+                         "namespace":  "kubesentinel-demo",
+                         "deployment":  "inventory",
+                         "pod":  "inventory-864667d8f4-l6tn7",
+                         "pod_uid":  "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+                         "container":  "inventory",
+                         "container_id":  "containerd://081d579ac893f8939146b063a63bbcd77b602a66fa5ba85227e88bded605e176",
+                         "restarts":  0,
+                         "limit_bytes":  67108864,
+                         "observed_at":  "2026-12-14T16:42:10.37Z",
+                         "usage_bytes":  11476992,
+                         "timestamp":  "2026-12-14T16:42:12.1155334Z",
+                         "status":  "healthy",
+                         "utilization_pct":  17.10205078125
+                     },
+                     {
+                         "namespace":  "kubesentinel-demo",
+                         "deployment":  "inventory",
+                         "pod":  "inventory-864667d8f4-hwbd9",
+                         "pod_uid":  "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+                         "container":  "inventory",
+                         "container_id":  "containerd://771ba338cd0201cbdd6bdbb2354be6e47584fad4d1cb9c70b19e009b85b72a55",
+                         "restarts":  0,
+                         "limit_bytes":  67108864,
+                         "observed_at":  "2026-12-14T16:50:08.241Z",
+                         "usage_bytes":  4153344,
+                         "timestamp":  "2026-12-14T16:50:12.1195324Z",
+                         "status":  "healthy",
+                         "utilization_pct":  6.18896484375
+                     }
+                 ],
+    "cluster":  "kind-microservices-lab",
+    "demo":  {
+                 "run":  "f32b836ca1724faa9970f3359f8cf371",
+                 "target":  "ad2215ec-1f39-4d41-95a0-6766623909ee",
+                 "container":  "containerd://cb24ab927d5297bba8238bbae6ebe806a809206bb4f8e561ccdaf6984a84d8b4",
+                 "pod":  "inventory-864667d8f4-hx8mc",
+                 "started":  "2026-12-14T16:19:54.923Z",
+                 "heartbeat":  "2026-12-14T16:32:42.347Z",
+                 "outcome":  "verified",
+                 "armed":  false,
+                 "stopped":  true,
+                 "decisions":  [
+                                   {
+                                       "policy":  "predictive",
+                                       "timestamp":  "2026-12-14T16:29:55.253214Z",
+                                       "action_id":  "60656fde71fd15c9",
+                                       "event":  "recovery_candidate",
+                                       "mode":  "dry-run",
+                                       "reason":  "qualifying_forecast",
+                                       "prediction":  {
+                                                          "namespace":  "kubesentinel-demo",
+                                                          "deployment":  "inventory",
+                                                          "pod":  "inventory-864667d8f4-hx8mc",
+                                                          "pod_uid":  "ad2215ec-1f39-4d41-95a0-6766623909ee",
+                                                          "container":  "inventory",
+                                                          "container_id":  "containerd://cb24ab927d5297bba8238bbae6ebe806a809206bb4f8e561ccdaf6984a84d8b4",
+                                                          "restarts":  0,
+                                                          "limit_bytes":  67108864,
+                                                          "observed_at":  "2026-12-14T16:29:49.765Z",
+                                                          "usage_bytes":  45056000,
+                                                          "timestamp":  "2026-12-14T16:29:55.2521273Z",
+                                                          "status":  "predicted_failure",
+                                                          "utilization_pct":  67.138671875,
+                                                          "failure_type":  "memory_exhaustion",
+                                                          "severity":  "warning",
+                                                          "eta_seconds":  353.955283549,
+                                                          "early_seconds":  347.635189669,
+                                                          "late_seconds":  359.368932038,
+                                                          "confidence":  0.9989071038251366
+                                                      },
+                                       "consecutive":  1,
+                                       "remaining_seconds":  348.467069549
+                                   },
+                                   {
+                                       "policy":  "predictive",
+                                       "timestamp":  "2026-12-14T16:30:11.2746497Z",
+                                       "action_id":  "60656fde71fd15c9",
+                                       "event":  "would_recover",
+                                       "mode":  "dry-run",
+                                       "reason":  "safety_checks_passed",
+                                       "prediction":  {
+                                                          "namespace":  "kubesentinel-demo",
+                                                          "deployment":  "inventory",
+                                                          "pod":  "inventory-864667d8f4-hx8mc",
+                                                          "pod_uid":  "ad2215ec-1f39-4d41-95a0-6766623909ee",
+                                                          "container":  "inventory",
+                                                          "container_id":  "containerd://cb24ab927d5297bba8238bbae6ebe806a809206bb4f8e561ccdaf6984a84d8b4",
+                                                          "restarts":  0,
+                                                          "limit_bytes":  67108864,
+                                                          "observed_at":  "2026-12-14T16:30:09.765Z",
+                                                          "usage_bytes":  46288896,
+                                                          "timestamp":  "2026-12-14T16:30:11.2506542Z",
+                                                          "status":  "predicted_failure",
+                                                          "utilization_pct":  68.975830078125,
+                                                          "failure_type":  "memory_exhaustion",
+                                                          "severity":  "warning",
+                                                          "eta_seconds":  334.114811568,
+                                                          "early_seconds":  328.531609775,
+                                                          "late_seconds":  338.999607689,
+                                                          "confidence":  0.9989759344598055
+                                                      },
+                                       "consecutive":  3,
+                                       "remaining_seconds":  332.605161868
+                                   },
+                                   {
+                                       "policy":  "predictive",
+                                       "timestamp":  "2026-12-14T16:31:47.2917788Z",
+                                       "action_id":  "60656fde71fd15c9",
+                                       "event":  "recovery_initiated",
+                                       "mode":  "active",
+                                       "reason":  "safety_checks_passed",
+                                       "prediction":  {
+                                                          "namespace":  "kubesentinel-demo",
+                                                          "deployment":  "inventory",
+                                                          "pod":  "inventory-864667d8f4-hx8mc",
+                                                          "pod_uid":  "ad2215ec-1f39-4d41-95a0-6766623909ee",
+                                                          "container":  "inventory",
+                                                          "container_id":  "containerd://cb24ab927d5297bba8238bbae6ebe806a809206bb4f8e561ccdaf6984a84d8b4",
+                                                          "restarts":  0,
+                                                          "limit_bytes":  67108864,
+                                                          "observed_at":  "2026-12-14T16:31:39.765Z",
+                                                          "usage_bytes":  51351552,
+                                                          "timestamp":  "2026-12-14T16:31:47.2532896Z",
+                                                          "status":  "predicted_failure",
+                                                          "utilization_pct":  76.519775390625,
+                                                          "failure_type":  "memory_exhaustion",
+                                                          "severity":  "critical",
+                                                          "eta_seconds":  253.130917948,
+                                                          "early_seconds":  249.158031088,
+                                                          "late_seconds":  256.760106788,
+                                                          "confidence":  0.9992175273865415
+                                                      },
+                                       "consecutive":  12,
+                                       "remaining_seconds":  245.60466994799998,
+                                       "started_at":  "2026-12-14T16:31:47.291248Z"
+                                   },
+                                   {
+                                       "policy":  "predictive",
+                                       "timestamp":  "2026-12-14T16:31:47.3851708Z",
+                                       "action_id":  "60656fde71fd15c9",
+                                       "event":  "eviction_accepted",
+                                       "mode":  "active",
+                                       "reason":  "awaiting_replacement",
+                                       "prediction":  {
+                                                          "namespace":  "kubesentinel-demo",
+                                                          "deployment":  "inventory",
+                                                          "pod":  "inventory-864667d8f4-hx8mc",
+                                                          "pod_uid":  "ad2215ec-1f39-4d41-95a0-6766623909ee",
+                                                          "container":  "inventory",
+                                                          "container_id":  "containerd://cb24ab927d5297bba8238bbae6ebe806a809206bb4f8e561ccdaf6984a84d8b4",
+                                                          "restarts":  0,
+                                                          "limit_bytes":  67108864,
+                                                          "observed_at":  "2026-12-14T16:31:39.765Z",
+                                                          "usage_bytes":  51351552,
+                                                          "timestamp":  "2026-12-14T16:31:47.2532896Z",
+                                                          "status":  "predicted_failure",
+                                                          "utilization_pct":  76.519775390625,
+                                                          "failure_type":  "memory_exhaustion",
+                                                          "severity":  "critical",
+                                                          "eta_seconds":  253.130917948,
+                                                          "early_seconds":  249.158031088,
+                                                          "late_seconds":  256.760106788,
+                                                          "confidence":  0.9992175273865415
+                                                      },
+                                       "consecutive":  12,
+                                       "remaining_seconds":  245.60466994799998,
+                                       "started_at":  "2026-12-14T16:31:47.291248Z",
+                                       "accepted_at":  "2026-12-14T16:31:47.3851708Z",
+                                       "http_status":  201
+                                   },
+                                   {
+                                       "policy":  "predictive",
+                                       "timestamp":  "2026-12-14T16:32:09.4064793Z",
+                                       "action_id":  "60656fde71fd15c9",
+                                       "event":  "recovery_verified",
+                                       "mode":  "active",
+                                       "reason":  "replacement_ready_and_fresh",
+                                       "prediction":  {
+                                                          "namespace":  "kubesentinel-demo",
+                                                          "deployment":  "inventory",
+                                                          "pod":  "inventory-864667d8f4-hx8mc",
+                                                          "pod_uid":  "ad2215ec-1f39-4d41-95a0-6766623909ee",
+                                                          "container":  "inventory",
+                                                          "container_id":  "containerd://cb24ab927d5297bba8238bbae6ebe806a809206bb4f8e561ccdaf6984a84d8b4",
+                                                          "restarts":  0,
+                                                          "limit_bytes":  67108864,
+                                                          "observed_at":  "2026-12-14T16:31:39.765Z",
+                                                          "usage_bytes":  51351552,
+                                                          "timestamp":  "2026-12-14T16:31:47.2532896Z",
+                                                          "status":  "predicted_failure",
+                                                          "utilization_pct":  76.519775390625,
+                                                          "failure_type":  "memory_exhaustion",
+                                                          "severity":  "critical",
+                                                          "eta_seconds":  253.130917948,
+                                                          "early_seconds":  249.158031088,
+                                                          "late_seconds":  256.760106788,
+                                                          "confidence":  0.9992175273865415
+                                                      },
+                                       "consecutive":  12,
+                                       "remaining_seconds":  245.60466994799998,
+                                       "started_at":  "2026-12-14T16:31:47.291248Z",
+                                       "accepted_at":  "2026-12-14T16:31:47.3851708Z",
+                                       "http_status":  201,
+                                       "original_absent_at":  "2026-12-14T16:31:49.4081895Z",
+                                       "replacement_ready_at":  "2026-12-14T16:31:50Z",
+                                       "replacement":  {
+                                                           "namespace":  "kubesentinel-demo",
+                                                           "deployment":  "inventory",
+                                                           "pod":  "inventory-864667d8f4-hwbd9",
+                                                           "pod_uid":  "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+                                                           "container":  "inventory",
+                                                           "container_id":  "containerd://771ba338cd0201cbdd6bdbb2354be6e47584fad4d1cb9c70b19e009b85b72a55",
+                                                           "restarts":  0,
+                                                           "limit_bytes":  67108864,
+                                                           "observed_at":  "2026-12-14T16:32:08.241Z",
+                                                           "usage_bytes":  2486272
+                                                       },
+                                       "replacement_pct":  3.7,
+                                       "duration_seconds":  22.1152313,
+                                       "available_replicas":  2
+                                   }
+                               ],
+                 "live":  false
+             },
+    "deployment":  "inventory",
+    "fresh":  true,
+    "lab":  {
+                "order":  {
+                              "namespace":  "kubesentinel-demo",
+                              "deployment":  "order",
+                              "pod":  "order-55c5cbcb59-8xt89",
+                              "pod_uid":  "8839e8b6-7f0b-4090-8002-c6bbe68f9b34",
+                              "container":  "order",
+                              "container_id":  "containerd://63ee1ca4f2a6d7ebe29c8c201393fcb0c07f1af672f1650e80746bc94d3ee6a9",
+                              "restarts":  0,
+                              "limit_bytes":  67108864,
+                              "ready":  true,
+                              "metrics":  {
+                                              "namespace":  "kubesentinel-demo",
+                                              "deployment":  "order",
+                                              "pod":  "order-55c5cbcb59-8xt89",
+                                              "pod_uid":  "8839e8b6-7f0b-4090-8002-c6bbe68f9b34",
+                                              "container":  "order",
+                                              "container_id":  "containerd://63ee1ca4f2a6d7ebe29c8c201393fcb0c07f1af672f1650e80746bc94d3ee6a9",
+                                              "restarts":  0,
+                                              "limit_bytes":  67108864,
+                                              "observed_at":  "2026-12-14T16:56:56.122Z",
+                                              "usage_bytes":  5480448,
+                                              "success":  1642,
+                                              "failed":  0
+                                          }
+                          },
+                "kubernetes":  true,
+                "prometheus":  true,
+                "desired":  2,
+                "ready":  2,
+                "nodes":  3,
+                "ready_nodes":  3,
+                "inventory":  [
+                                  {
+                                      "namespace":  "kubesentinel-demo",
+                                      "deployment":  "inventory",
+                                      "pod":  "inventory-864667d8f4-hwbd9",
+                                      "pod_uid":  "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+                                      "container":  "inventory",
+                                      "container_id":  "containerd://771ba338cd0201cbdd6bdbb2354be6e47584fad4d1cb9c70b19e009b85b72a55",
+                                      "restarts":  0,
+                                      "limit_bytes":  67108864,
+                                      "ready":  true,
+                                      "cpu_millicores":  0.4547000000000079
+                                  },
+                                  {
+                                      "namespace":  "kubesentinel-demo",
+                                      "deployment":  "inventory",
+                                      "pod":  "inventory-864667d8f4-l6tn7",
+                                      "pod_uid":  "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+                                      "container":  "inventory",
+                                      "container_id":  "containerd://081d579ac893f8939146b063a63bbcd77b602a66fa5ba85227e88bded605e176",
+                                      "restarts":  0,
+                                      "limit_bytes":  67108864,
+                                      "ready":  true,
+                                      "cpu_millicores":  0.4747000000000057
+                                  }
+                              ]
+            },
+    "last_success":  "2026-12-14T16:57:00.1208138Z",
+    "latest":  "2026-12-14T16:56:58.241Z",
+    "mode":  "observe",
+    "namespace":  "kubesentinel-demo",
+    "phase4_stop":  true,
+    "policy":  {
+                   "agreement":  0.9,
+                   "consecutive":  3,
+                   "cooldown_s":  600,
+                   "fresh_s":  30,
+                   "min_peers":  1,
+                   "timeout_s":  120,
+                   "window_s":  600
+               },
+    "predictions":  [
+
+                    ],
+    "recovery_enabled":  false,
+    "server_time":  "2026-12-14T16:57:01.7927133Z",
+    "session":  [
+
+                ],
+    "telemetry":  "fresh",
+    "uptime_s":  3962,
+    "workloads":  [
+                      {
+                          "namespace":  "kubesentinel-demo",
+                          "deployment":  "inventory",
+                          "pod":  "inventory-864667d8f4-hwbd9",
+                          "pod_uid":  "b0bf3933-03e5-439a-bd26-84e41f0a9e07",
+                          "container":  "inventory",
+                          "container_id":  "containerd://771ba338cd0201cbdd6bdbb2354be6e47584fad4d1cb9c70b19e009b85b72a55",
+                          "restarts":  0,
+                          "limit_bytes":  67108864,
+                          "observed_at":  "2026-12-14T16:56:58.241Z",
+                          "usage_bytes":  4419584,
+                          "timestamp":  "2026-12-14T16:57:00.1208138Z",
+                          "status":  "healthy",
+                          "utilization_pct":  6.585693359375,
+                          "points":  [
+                                         {
+                                             "at":  "2026-12-14T16:32:08.241Z",
+                                             "bytes":  2486272
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:32:18.241Z",
+                                             "bytes":  2592768
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:32:28.241Z",
+                                             "bytes":  2662400
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:32:38.241Z",
+                                             "bytes":  2842624
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:32:48.241Z",
+                                             "bytes":  2899968
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:32:58.241Z",
+                                             "bytes":  2936832
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:33:08.241Z",
+                                             "bytes":  2957312
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:33:18.241Z",
+                                             "bytes":  3043328
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:33:28.241Z",
+                                             "bytes":  3375104
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:33:38.241Z",
+                                             "bytes":  3149824
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:33:48.241Z",
+                                             "bytes":  3510272
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:33:58.241Z",
+                                             "bytes":  3293184
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:34:08.243Z",
+                                             "bytes":  3342336
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:34:18.241Z",
+                                             "bytes":  3387392
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:34:28.241Z",
+                                             "bytes":  3411968
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:34:38.241Z",
+                                             "bytes":  3444736
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:34:48.241Z",
+                                             "bytes":  3211264
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:34:58.241Z",
+                                             "bytes":  3510272
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:35:08.241Z",
+                                             "bytes":  4050944
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:35:18.241Z",
+                                             "bytes":  4083712
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:35:28.241Z",
+                                             "bytes":  3600384
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:35:38.241Z",
+                                             "bytes":  3878912
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:35:48.241Z",
+                                             "bytes":  3915776
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:35:58.241Z",
+                                             "bytes":  3739648
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:36:08.241Z",
+                                             "bytes":  4005888
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:36:18.241Z",
+                                             "bytes":  4030464
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:36:28.241Z",
+                                             "bytes":  4325376
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:36:38.241Z",
+                                             "bytes":  3825664
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:36:48.241Z",
+                                             "bytes":  3862528
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:36:58.241Z",
+                                             "bytes":  3624960
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:37:08.241Z",
+                                             "bytes":  4243456
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:37:18.241Z",
+                                             "bytes":  4009984
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:37:28.241Z",
+                                             "bytes":  3772416
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:37:38.241Z",
+                                             "bytes":  4055040
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:37:48.241Z",
+                                             "bytes":  3833856
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:37:58.241Z",
+                                             "bytes":  4132864
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:38:08.241Z",
+                                             "bytes":  4169728
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:38:18.243Z",
+                                             "bytes":  4210688
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:38:28.241Z",
+                                             "bytes":  4255744
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:38:38.241Z",
+                                             "bytes":  4268032
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:38:48.241Z",
+                                             "bytes":  4288512
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:38:58.241Z",
+                                             "bytes":  4579328
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:39:08.241Z",
+                                             "bytes":  4603904
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:39:18.243Z",
+                                             "bytes":  4673536
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:39:28.241Z",
+                                             "bytes":  4456448
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:39:38.243Z",
+                                             "bytes":  4751360
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:39:48.241Z",
+                                             "bytes":  4759552
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:39:58.241Z",
+                                             "bytes":  4534272
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:40:08.241Z",
+                                             "bytes":  5083136
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:40:18.241Z",
+                                             "bytes":  4632576
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:40:28.241Z",
+                                             "bytes":  4653056
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:40:38.241Z",
+                                             "bytes":  4681728
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:40:48.241Z",
+                                             "bytes":  4698112
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:40:58.241Z",
+                                             "bytes":  4747264
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:41:08.241Z",
+                                             "bytes":  4763648
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:41:18.241Z",
+                                             "bytes":  4796416
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:41:28.241Z",
+                                             "bytes":  4861952
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:41:38.241Z",
+                                             "bytes":  5160960
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:41:48.241Z",
+                                             "bytes":  4935680
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:41:58.241Z",
+                                             "bytes":  5234688
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:42:08.241Z",
+                                             "bytes":  5001216
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:42:18.241Z",
+                                             "bytes":  5042176
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:42:28.241Z",
+                                             "bytes":  5083136
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:42:38.241Z",
+                                             "bytes":  5099520
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:42:48.241Z",
+                                             "bytes":  5427200
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:42:58.241Z",
+                                             "bytes":  5210112
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:43:08.241Z",
+                                             "bytes":  5271552
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:43:18.241Z",
+                                             "bytes":  5296128
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:43:28.241Z",
+                                             "bytes":  5332992
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:43:38.241Z",
+                                             "bytes":  5357568
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:43:48.241Z",
+                                             "bytes":  5394432
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:43:58.241Z",
+                                             "bytes":  5410816
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:44:08.241Z",
+                                             "bytes":  5705728
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:44:18.241Z",
+                                             "bytes":  5476352
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:44:28.241Z",
+                                             "bytes":  5513216
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:44:38.241Z",
+                                             "bytes":  5545984
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:44:48.241Z",
+                                             "bytes":  5591040
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:44:58.241Z",
+                                             "bytes":  5623808
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:45:08.241Z",
+                                             "bytes":  5910528
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:45:18.241Z",
+                                             "bytes":  5701632
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:45:28.241Z",
+                                             "bytes":  5713920
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:45:38.241Z",
+                                             "bytes":  5730304
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:45:48.241Z",
+                                             "bytes":  5799936
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:45:58.241Z",
+                                             "bytes":  6082560
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:46:08.241Z",
+                                             "bytes":  5865472
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:46:18.241Z",
+                                             "bytes":  5926912
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:46:28.241Z",
+                                             "bytes":  6250496
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:46:38.241Z",
+                                             "bytes":  6008832
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:46:48.241Z",
+                                             "bytes":  6012928
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:46:58.241Z",
+                                             "bytes":  6045696
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:47:08.241Z",
+                                             "bytes":  6602752
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:47:18.243Z",
+                                             "bytes":  6627328
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:47:28.241Z",
+                                             "bytes":  6635520
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:47:38.241Z",
+                                             "bytes":  6901760
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:47:48.241Z",
+                                             "bytes":  6934528
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:47:58.241Z",
+                                             "bytes":  6938624
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:48:08.241Z",
+                                             "bytes":  6701056
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:48:18.241Z",
+                                             "bytes":  7024640
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:48:28.241Z",
+                                             "bytes":  7299072
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:48:38.241Z",
+                                             "bytes":  6799360
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:48:48.241Z",
+                                             "bytes":  6832128
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:48:58.241Z",
+                                             "bytes":  7094272
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:49:08.241Z",
+                                             "bytes":  4124672
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:49:18.241Z",
+                                             "bytes":  4128768
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:49:28.243Z",
+                                             "bytes":  4128768
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:49:38.241Z",
+                                             "bytes":  4124672
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:49:48.241Z",
+                                             "bytes":  4395008
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:49:58.241Z",
+                                             "bytes":  4390912
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:50:08.241Z",
+                                             "bytes":  4153344
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:50:18.241Z",
+                                             "bytes":  4161536
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:50:28.241Z",
+                                             "bytes":  4161536
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:50:38.241Z",
+                                             "bytes":  4165632
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:50:48.241Z",
+                                             "bytes":  4423680
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:50:58.241Z",
+                                             "bytes":  4182016
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:51:08.241Z",
+                                             "bytes":  4268032
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:51:18.241Z",
+                                             "bytes":  4268032
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:51:28.241Z",
+                                             "bytes":  4296704
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:51:38.241Z",
+                                             "bytes":  4554752
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:51:48.241Z",
+                                             "bytes":  4292608
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:51:58.241Z",
+                                             "bytes":  4292608
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:52:08.241Z",
+                                             "bytes":  4296704
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:52:18.241Z",
+                                             "bytes":  4292608
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:52:28.241Z",
+                                             "bytes":  4554752
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:52:38.241Z",
+                                             "bytes":  4558848
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:52:48.241Z",
+                                             "bytes":  4296704
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:52:58.243Z",
+                                             "bytes":  4562944
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:53:08.241Z",
+                                             "bytes":  4399104
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:53:18.241Z",
+                                             "bytes":  4399104
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:53:28.241Z",
+                                             "bytes":  4456448
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:53:38.241Z",
+                                             "bytes":  4460544
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:53:48.241Z",
+                                             "bytes":  4460544
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:53:58.243Z",
+                                             "bytes":  4472832
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:54:08.243Z",
+                                             "bytes":  5017600
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:54:18.243Z",
+                                             "bytes":  4800512
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:54:28.241Z",
+                                             "bytes":  4530176
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:54:38.241Z",
+                                             "bytes":  4550656
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:54:48.241Z",
+                                             "bytes":  4550656
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:54:58.241Z",
+                                             "bytes":  4558848
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:55:08.241Z",
+                                             "bytes":  4268032
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:55:18.241Z",
+                                             "bytes":  4276224
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:55:28.241Z",
+                                             "bytes":  4333568
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:55:38.241Z",
+                                             "bytes":  4337664
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:55:48.241Z",
+                                             "bytes":  4349952
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:55:58.241Z",
+                                             "bytes":  4349952
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:56:08.241Z",
+                                             "bytes":  4358144
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:56:18.241Z",
+                                             "bytes":  4390912
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:56:28.241Z",
+                                             "bytes":  4911104
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:56:38.241Z",
+                                             "bytes":  4403200
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:56:48.241Z",
+                                             "bytes":  4419584
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:56:58.241Z",
+                                             "bytes":  4419584
+                                         }
+                                     ]
+                      },
+                      {
+                          "namespace":  "kubesentinel-demo",
+                          "deployment":  "inventory",
+                          "pod":  "inventory-864667d8f4-l6tn7",
+                          "pod_uid":  "0d4f9c9d-843b-47b8-93fa-d6d321174c82",
+                          "container":  "inventory",
+                          "container_id":  "containerd://081d579ac893f8939146b063a63bbcd77b602a66fa5ba85227e88bded605e176",
+                          "restarts":  0,
+                          "limit_bytes":  67108864,
+                          "observed_at":  "2026-12-14T16:56:50.37Z",
+                          "usage_bytes":  11137024,
+                          "timestamp":  "2026-12-14T16:56:52.107008Z",
+                          "status":  "healthy",
+                          "utilization_pct":  16.595458984375,
+                          "points":  [
+                                         {
+                                             "at":  "2026-12-14T16:32:10.37Z",
+                                             "bytes":  11325440
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:32:20.37Z",
+                                             "bytes":  11370496
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:32:30.37Z",
+                                             "bytes":  11685888
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:32:40.37Z",
+                                             "bytes":  11436032
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:32:50.37Z",
+                                             "bytes":  11436032
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:33:00.37Z",
+                                             "bytes":  11694080
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:33:10.37Z",
+                                             "bytes":  11444224
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:33:20.37Z",
+                                             "bytes":  11472896
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:33:30.37Z",
+                                             "bytes":  11505664
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:33:40.37Z",
+                                             "bytes":  11776000
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:33:50.37Z",
+                                             "bytes":  10731520
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:34:00.37Z",
+                                             "bytes":  11001856
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:34:10.37Z",
+                                             "bytes":  11788288
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:34:20.37Z",
+                                             "bytes":  10780672
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:34:30.37Z",
+                                             "bytes":  11304960
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:34:40.37Z",
+                                             "bytes":  11304960
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:34:50.37Z",
+                                             "bytes":  11042816
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:35:00.37Z",
+                                             "bytes":  11042816
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:35:10.37Z",
+                                             "bytes":  11059200
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:35:20.37Z",
+                                             "bytes":  10797056
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:35:30.37Z",
+                                             "bytes":  10797056
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:35:40.37Z",
+                                             "bytes":  11067392
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:35:50.37Z",
+                                             "bytes":  11071488
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:36:00.37Z",
+                                             "bytes":  10813440
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:36:10.37Z",
+                                             "bytes":  10547200
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:36:20.37Z",
+                                             "bytes":  11595776
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:36:30.37Z",
+                                             "bytes":  11112448
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:36:40.37Z",
+                                             "bytes":  10858496
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:36:50.37Z",
+                                             "bytes":  11120640
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:37:00.37Z",
+                                             "bytes":  11128832
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:37:10.37Z",
+                                             "bytes":  11128832
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:37:20.37Z",
+                                             "bytes":  11137024
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:37:30.37Z",
+                                             "bytes":  11415552
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:37:40.37Z",
+                                             "bytes":  10919936
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:37:50.37Z",
+                                             "bytes":  11452416
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:38:00.37Z",
+                                             "bytes":  11202560
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:38:10.37Z",
+                                             "bytes":  11218944
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:38:20.37Z",
+                                             "bytes":  11223040
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:38:30.37Z",
+                                             "bytes":  11034624
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:38:40.37Z",
+                                             "bytes":  10776576
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:38:50.37Z",
+                                             "bytes":  11038720
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:39:00.37Z",
+                                             "bytes":  11038720
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:39:10.37Z",
+                                             "bytes":  10780672
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:39:20.37Z",
+                                             "bytes":  11042816
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:39:30.37Z",
+                                             "bytes":  10784768
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:39:40.37Z",
+                                             "bytes":  11042816
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:39:50.37Z",
+                                             "bytes":  11309056
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:40:00.37Z",
+                                             "bytes":  10792960
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:40:10.37Z",
+                                             "bytes":  10813440
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:40:20.37Z",
+                                             "bytes":  11337728
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:40:30.37Z",
+                                             "bytes":  11108352
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:40:40.37Z",
+                                             "bytes":  10866688
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:40:50.37Z",
+                                             "bytes":  11411456
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:41:00.37Z",
+                                             "bytes":  11153408
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:41:10.37Z",
+                                             "bytes":  11419648
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:41:20.37Z",
+                                             "bytes":  11173888
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:41:30.37Z",
+                                             "bytes":  11194368
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:41:40.37Z",
+                                             "bytes":  11194368
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:41:50.37Z",
+                                             "bytes":  11206656
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:42:00.37Z",
+                                             "bytes":  11210752
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:42:10.37Z",
+                                             "bytes":  11476992
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:42:20.37Z",
+                                             "bytes":  11476992
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:42:30.37Z",
+                                             "bytes":  10964992
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:42:40.37Z",
+                                             "bytes":  10706944
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:42:50.37Z",
+                                             "bytes":  10969088
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:43:00.37Z",
+                                             "bytes":  10969088
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:43:10.37Z",
+                                             "bytes":  10969088
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:43:20.37Z",
+                                             "bytes":  10969088
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:43:30.37Z",
+                                             "bytes":  10444800
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:43:40.37Z",
+                                             "bytes":  10969088
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:43:50.37Z",
+                                             "bytes":  10973184
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:44:00.37Z",
+                                             "bytes":  10964992
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:44:10.37Z",
+                                             "bytes":  10727424
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:44:20.37Z",
+                                             "bytes":  10997760
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:44:30.37Z",
+                                             "bytes":  10805248
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:44:40.37Z",
+                                             "bytes":  11083776
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:44:50.37Z",
+                                             "bytes":  11124736
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:45:00.37Z",
+                                             "bytes":  11386880
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:45:10.37Z",
+                                             "bytes":  11132928
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:45:20.37Z",
+                                             "bytes":  11132928
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:45:30.37Z",
+                                             "bytes":  10891264
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:45:40.37Z",
+                                             "bytes":  11157504
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:45:50.37Z",
+                                             "bytes":  11419648
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:46:00.37Z",
+                                             "bytes":  11161600
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:46:10.37Z",
+                                             "bytes":  11177984
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:46:20.37Z",
+                                             "bytes":  10919936
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:46:30.37Z",
+                                             "bytes":  10993664
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:46:40.37Z",
+                                             "bytes":  10731520
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:46:50.37Z",
+                                             "bytes":  10731520
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:47:00.37Z",
+                                             "bytes":  10997760
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:47:10.37Z",
+                                             "bytes":  10731520
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:47:20.37Z",
+                                             "bytes":  10993664
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:47:30.37Z",
+                                             "bytes":  11251712
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:47:40.37Z",
+                                             "bytes":  11001856
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:47:50.37Z",
+                                             "bytes":  11522048
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:48:00.37Z",
+                                             "bytes":  10997760
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:48:10.37Z",
+                                             "bytes":  10731520
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:48:20.37Z",
+                                             "bytes":  10731520
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:48:30.37Z",
+                                             "bytes":  10760192
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:48:40.37Z",
+                                             "bytes":  10772480
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:48:50.37Z",
+                                             "bytes":  10797056
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:49:00.37Z",
+                                             "bytes":  10801152
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:49:10.37Z",
+                                             "bytes":  11063296
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:49:20.37Z",
+                                             "bytes":  11325440
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:49:30.37Z",
+                                             "bytes":  11063296
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:49:40.37Z",
+                                             "bytes":  11067392
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:49:50.37Z",
+                                             "bytes":  11341824
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:50:00.37Z",
+                                             "bytes":  11350016
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:50:10.37Z",
+                                             "bytes":  10842112
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:50:20.37Z",
+                                             "bytes":  10846208
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:50:30.37Z",
+                                             "bytes":  10977280
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:50:40.37Z",
+                                             "bytes":  11018240
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:50:50.37Z",
+                                             "bytes":  11022336
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:51:00.37Z",
+                                             "bytes":  11022336
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:51:10.37Z",
+                                             "bytes":  11026432
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:51:20.37Z",
+                                             "bytes":  11300864
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:51:30.37Z",
+                                             "bytes":  10801152
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:51:40.37Z",
+                                             "bytes":  11112448
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:51:50.37Z",
+                                             "bytes":  11145216
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:52:00.37Z",
+                                             "bytes":  11173888
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:52:10.37Z",
+                                             "bytes":  11198464
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:52:20.37Z",
+                                             "bytes":  11214848
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:52:30.37Z",
+                                             "bytes":  11317248
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:52:40.37Z",
+                                             "bytes":  11399168
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:52:50.37Z",
+                                             "bytes":  11145216
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:53:00.37Z",
+                                             "bytes":  11145216
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:53:10.37Z",
+                                             "bytes":  10895360
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:53:20.37Z",
+                                             "bytes":  11177984
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:53:30.37Z",
+                                             "bytes":  11182080
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:53:40.37Z",
+                                             "bytes":  11202560
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:53:50.37Z",
+                                             "bytes":  11489280
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:54:00.37Z",
+                                             "bytes":  11042816
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:54:10.37Z",
+                                             "bytes":  11042816
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:54:20.37Z",
+                                             "bytes":  11325440
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:54:30.37Z",
+                                             "bytes":  10907648
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:54:40.37Z",
+                                             "bytes":  10715136
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:54:50.37Z",
+                                             "bytes":  11010048
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:55:00.37Z",
+                                             "bytes":  11014144
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:55:10.37Z",
+                                             "bytes":  11014144
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:55:20.37Z",
+                                             "bytes":  11018240
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:55:30.37Z",
+                                             "bytes":  10764288
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:55:40.37Z",
+                                             "bytes":  10776576
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:55:50.37Z",
+                                             "bytes":  11055104
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:56:00.37Z",
+                                             "bytes":  11067392
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:56:10.37Z",
+                                             "bytes":  11333632
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:56:20.37Z",
+                                             "bytes":  10813440
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:56:30.37Z",
+                                             "bytes":  11083776
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:56:40.37Z",
+                                             "bytes":  10842112
+                                         },
+                                         {
+                                             "at":  "2026-12-14T16:56:50.37Z",
+                                             "bytes":  11137024
+                                         }
+                                     ]
+                      }
+                  ]
+}

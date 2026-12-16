@@ -1,0 +1,8 @@
+NAME                              READY   STATUS    RESTARTS   AGE     IP           NODE                        NOMINATED NODE   READINESS GATES
+pod/inventory-864667d8f4-hx8mc    1/1     Running   0          4m16s   10.244.1.4   microservices-lab-worker    <none>           <none>
+pod/inventory-864667d8f4-l6tn7    1/1     Running   0          4m16s   10.244.2.5   microservices-lab-worker2   <none>           <none>
+pod/order-55c5cbcb59-8xt89        1/1     Running   0          4m16s   10.244.1.5   microservices-lab-worker    <none>           <none>
+pod/prometheus-6c54c6cc6c-qnwff   1/1     Running   0          4m16s   10.244.1.6   microservices-lab-worker    <none>           <none>
+
+NAME                                   MIN AVAILABLE   MAX UNAVAILABLE   ALLOWED DISRUPTIONS   AGE
+poddisruptionbudget.policy/inventory   1               N/A               1                     4m16s

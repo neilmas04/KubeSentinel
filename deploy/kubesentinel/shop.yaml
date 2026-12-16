@@ -1,0 +1,248 @@
+apiVersion: v1
+kind: Namespace
+metadata: {name: kubesentinel-demo}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: inventory, namespace: kubesentinel-demo}
+spec:
+  type: ClusterIP
+  selector: {app: inventory}
+  ports: [{port: 8000}]
+---
+apiVersion: v1
+kind: Service
+metadata: {name: inventory-metrics, namespace: kubesentinel-demo}
+spec:
+  clusterIP: None
+  selector: {app: inventory}
+  ports: [{port: 8000}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: inventory
+  namespace: kubesentinel-demo
+  annotations: {kubesentinel.io/recovery: stateless}
+  labels: {kubesentinel-lab: "true"}
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app: inventory}
+  template:
+    metadata:
+      labels: {app: inventory, kubesentinel-lab: "true"}
+    spec:
+      automountServiceAccountToken: false
+      securityContext: {runAsNonRoot: true, runAsUser: 10001}
+      containers:
+        - name: inventory
+          image: kubesentinel-shop:6b
+          imagePullPolicy: Never
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: [ALL]}
+          env:
+            - {name: ROLE, value: inventory}
+            - name: POD_NAME
+              valueFrom:
+                fieldRef: {fieldPath: metadata.name}
+            - name: POD_UID
+              valueFrom:
+                fieldRef: {fieldPath: metadata.uid}
+          resources:
+            requests: {memory: 24Mi, cpu: 5m}
+            limits: {memory: 64Mi, cpu: 100m}
+          readinessProbe:
+            httpGet: {path: /readyz, port: 8000}
+            periodSeconds: 2
+          livenessProbe:
+            httpGet: {path: /healthz, port: 8000}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: order, namespace: kubesentinel-demo}
+spec:
+  type: ClusterIP
+  selector: {app: order}
+  ports: [{port: 8000}]
+---
+apiVersion: v1
+kind: Service
+metadata: {name: order-metrics, namespace: kubesentinel-demo}
+spec:
+  clusterIP: None
+  selector: {app: order}
+  ports: [{port: 8000}]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: order
+  namespace: kubesentinel-demo
+
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: order}
+  template:
+    metadata:
+      labels: {app: order}
+    spec:
+      automountServiceAccountToken: false
+      securityContext: {runAsNonRoot: true, runAsUser: 10001}
+      containers:
+        - name: order
+          image: kubesentinel-shop:6b
+          imagePullPolicy: Never
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: [ALL]}
+          env:
+            - {name: ROLE, value: order}
+            - name: POD_NAME
+              valueFrom:
+                fieldRef: {fieldPath: metadata.name}
+            - name: POD_UID
+              valueFrom:
+                fieldRef: {fieldPath: metadata.uid}
+          resources:
+            requests: {memory: 24Mi, cpu: 5m}
+            limits: {memory: 64Mi, cpu: 100m}
+          readinessProbe:
+            httpGet: {path: /readyz, port: 8000}
+            periodSeconds: 2
+          livenessProbe:
+            httpGet: {path: /healthz, port: 8000}
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: prometheus
+  namespace: kubesentinel-demo
+data:
+  prometheus.yml: |
+    global:
+      scrape_interval: 10s
+      scrape_timeout: 4s
+    scrape_configs:
+      - job_name: inventory
+        dns_sd_configs:
+          - names: [inventory-metrics.kubesentinel-demo.svc.cluster.local]
+            type: A
+            port: 8000
+            refresh_interval: 10s
+      - job_name: order
+        dns_sd_configs:
+          - names: [order-metrics.kubesentinel-demo.svc.cluster.local]
+            type: A
+            port: 8000
+            refresh_interval: 10s
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: prometheus
+  namespace: kubesentinel-demo
+spec:
+  selector: {app: prometheus}
+  ports:
+    - port: 9090
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: prometheus
+  namespace: kubesentinel-demo
+spec:
+  replicas: 1
+  strategy: {type: Recreate}
+  selector:
+    matchLabels: {app: prometheus}
+  template:
+    metadata:
+      labels: {app: prometheus}
+    spec:
+      automountServiceAccountToken: false
+      securityContext: {runAsNonRoot: true, runAsUser: 65534, fsGroup: 65534}
+      containers:
+        - name: prometheus
+          image: prom/prometheus:v3.5.0
+          args:
+            - --config.file=/etc/prometheus/prometheus.yml
+            - --storage.tsdb.path=/prometheus
+            - --storage.tsdb.retention.time=2h
+            - --storage.tsdb.retention.size=64MB
+          resources:
+            requests: {memory: 64Mi, cpu: 10m}
+            limits: {memory: 192Mi, cpu: 200m}
+          readinessProbe:
+            httpGet: {path: /-/ready, port: 9090}
+          volumeMounts:
+            - {name: config, mountPath: /etc/prometheus}
+            - {name: data, mountPath: /prometheus}
+      volumes:
+        - name: config
+          configMap: {name: prometheus}
+        - name: data
+          emptyDir: {sizeLimit: 256Mi}
+
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: inventory
+  namespace: kubesentinel-demo
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels:
+      app: inventory
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: kubesentinel
+  namespace: kubesentinel-demo
+automountServiceAccountToken: false
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: kubesentinel
+  namespace: kubesentinel-demo
+rules:
+  - apiGroups: [""]
+    resources: [pods]
+    verbs: [list]
+  - apiGroups: [apps]
+    resources: [replicasets]
+    verbs: [list]
+  - apiGroups: [apps]
+    resources: [deployments]
+    resourceNames: [inventory]
+    verbs: [get]
+  - apiGroups: [policy]
+    resources: [poddisruptionbudgets]
+    resourceNames: [inventory]
+    verbs: [get]
+  - apiGroups: [""]
+    resources: [services/proxy]
+    resourceNames: ["prometheus:9090"]
+    verbs: [get]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: kubesentinel
+  namespace: kubesentinel-demo
+subjects:
+  - kind: ServiceAccount
+    name: kubesentinel
+    namespace: kubesentinel-demo
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: kubesentinel

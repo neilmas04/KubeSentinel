@@ -1,0 +1,6 @@
+ok  	github.com/benfradjselim/ruptura/cmd/shop	(cached)
+?   	github.com/benfradjselim/ruptura/cmd/kubesentinel	[no test files]
+ok  	github.com/benfradjselim/ruptura/cmd/kubesentinel-dashboard	2.562s
+ok  	github.com/benfradjselim/ruptura/internal/recovery	1.120s
+ok  	github.com/benfradjselim/ruptura/cmd/kubesentinel-dashboard	2.400s
+ok  	github.com/benfradjselim/ruptura/internal/recovery	1.104s
